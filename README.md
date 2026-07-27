@@ -4,6 +4,8 @@ A population pharmacokinetic modeling project built in R using nlmixr2. This fit
 
 This project is the R/nlmixr2 companion to a parallel Python implementation of the same structural model, built to compare a true nonlinear mixed effects estimation method (FOCEI) against a simplified Standard Two-Stage approach.
 
+Python companion project: [pkpd_modeling_project](../pkpd_modeling_project)
+
 ## Background
 
 Population pharmacokinetic models are almost always fit using nonlinear mixed effects methods, most commonly in NONMEM, Monolix, or nlmixr2. These platforms fit every subject in a dataset simultaneously in one joint model, estimating both the population typical parameter values and how much individual subjects vary around them. This is what separates a true population PK analysis from simply fitting each subject's data independently.
